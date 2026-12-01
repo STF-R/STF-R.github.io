@@ -1299,19 +1299,38 @@ body.home-cinematic .cinematic-hero-art {
    quelle que soit la taille de l'écran. L'image est en object-fit:cover (2047×1126) :
    échelle = max(100vw/2047, 100vh/1126) ; le bas du sous-titre est à 912 px dans l'image,
    soit 349 px sous son centre. L'image est agrandie d'un facteur --hero-k depuis le haut. */
-@media screen and (min-width: 737px) {
+body.home-cinematic .cover-discover {
+  --tagline-bottom: calc(var(--hero-k) * (50svh + max(17.0494vw, 30.9947svh)));
+  --cue-top: min(calc(var(--tagline-bottom) + clamp(10px, 2svh, 24px)), calc(100svh - 58px));
+  top: var(--cue-top) !important;
+  bottom: auto !important;
+  height: auto !important;
+}
+body.home-cinematic .cover-discover-arrow {
+  height: clamp(24px, calc(100svh - var(--cue-top) - 46px), 72px) !important;
+}
+body.home-cinematic .cover-discover-arrow::before {
+  height: calc(100% - 14px) !important;
+}
+/* Téléphones : libellé de 12 px, marge de 14 px, flèche de 61 px au plus. */
+@media screen and (max-width: 736px) {
   body.home-cinematic .cover-discover {
-    --tagline-bottom: calc(var(--hero-k) * (50vh + max(17.0494vw, 30.9947vh)));
-    --cue-top: min(calc(var(--tagline-bottom) + clamp(14px, 2vh, 24px)), calc(100vh - 58px));
-    top: var(--cue-top) !important;
-    bottom: auto !important;
-    height: auto !important;
+    --cue-top: min(calc(var(--tagline-bottom) + clamp(10px, 2svh, 24px)), calc(100svh - 52px));
   }
   body.home-cinematic .cover-discover-arrow {
-    height: clamp(24px, calc(100vh - var(--cue-top) - 46px), 72px) !important;
+    height: clamp(24px, calc(100svh - var(--cue-top) - 40px), 61px) !important;
   }
   body.home-cinematic .cover-discover-arrow::before {
-    height: calc(100% - 14px) !important;
+    height: calc(100% - 12px) !important;
+  }
+}
+/* Écrans très bas (téléphone à l'horizontale, fort zoom) : libellé seul, sans flèche. */
+@media screen and (max-height: 480px) {
+  body.home-cinematic .cover-discover {
+    --cue-top: min(calc(var(--tagline-bottom) + 8px), calc(100svh - 24px));
+  }
+  body.home-cinematic .cover-discover-arrow {
+    display: none !important;
   }
 }
 
