@@ -108,7 +108,7 @@ body > .floating-nav { position: fixed !important; top: 18px; right: 22px; left:
     height: 100svh;
     min-height: 640px;
     aspect-ratio: auto;
-    background-image: url("../../images/hero-cinematic.png");
+    background-image: url("../../images/hero-cinematic.webp");
     background-repeat: no-repeat;
     background-position: 50% 16%;
     background-size: auto 100%;
@@ -334,7 +334,7 @@ body.paradigm-corporate .corp-main::after {
 
 /* 2026-09 — V7 return to the deployed legacy cover, with the corporate site sliding over it */
 body.paradigm-corporate.home-cinematic::before {
-  background-image:url("../../images/hero-cinematic.png");
+  background-image:url("../../images/hero-cinematic.webp");
   background-size:cover;
   background-position:center center;
   filter:brightness(.78) saturate(.82);
@@ -1292,5 +1292,30 @@ body.home-cinematic .cinematic-hero-art {
     margin-top: .18rem;
     border-left: 0;
     border-top: 1px solid rgba(178,205,230,.18);
+  }
+}
+
+/* 2026-12 — « Découvrir » placé sous le texte intégré à l'image (logo, titre, sous-titre),
+   quelle que soit la taille de l'écran. L'image est en object-fit:cover (2047×1126) :
+   échelle = max(100vw/2047, 100vh/1126) ; le bas du sous-titre est à 912 px dans l'image,
+   soit 349 px sous son centre. On ajoute le décalage translateY appliqué à l'image. */
+@media screen and (min-width: 737px) {
+  body.home-cinematic .cover-discover {
+    --tagline-bottom: calc(50vh + max(17.0494vw, 30.9947vh) + clamp(22px, 3.2vh, 42px));
+    --cue-top: min(calc(var(--tagline-bottom) + clamp(14px, 2vh, 24px)), calc(100vh - 64px));
+    top: var(--cue-top) !important;
+    bottom: auto !important;
+    height: auto !important;
+  }
+  body.home-cinematic .cover-discover-arrow {
+    height: clamp(24px, calc(100vh - var(--cue-top) - 46px), 72px) !important;
+  }
+  body.home-cinematic .cover-discover-arrow::before {
+    height: calc(100% - 14px) !important;
+  }
+}
+@media screen and (min-width: 737px) and (max-height: 760px) {
+  body.home-cinematic .cover-discover {
+    --tagline-bottom: calc(50vh + max(17.0494vw, 30.9947vh) + clamp(12px, 2vh, 20px));
   }
 }
