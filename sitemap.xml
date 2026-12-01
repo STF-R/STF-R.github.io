@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://paradigm-ai.fr/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/index.html"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://paradigm-ai.fr/index-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/index.html"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://paradigm-ai.fr/thisisparadigmai.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/thisisparadigmai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/thisisparadigmai-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/thisisparadigmai.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://paradigm-ai.fr/thisisparadigmai-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/thisisparadigmai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/thisisparadigmai-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/thisisparadigmai.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://paradigm-ai.fr/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/mentions-legales.html"/>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://paradigm-ai.fr/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://paradigm-ai.fr/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paradigm-ai.fr/legal-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paradigm-ai.fr/mentions-legales.html"/>
+    <priority>0.3</priority>
+  </url>
+</urlset>

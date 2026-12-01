@@ -1319,3 +1319,13 @@ body.home-cinematic .cinematic-hero-art {
     --tagline-bottom: calc(50vh + max(17.0494vw, 30.9947vh) + clamp(12px, 2vh, 20px));
   }
 }
+
+/* 2026-12 — pages légales, lien de pied de page, information du formulaire, anti-spam */
+.hp-field{display:none !important}
+body.paradigm-corporate .corp-footer a{color:inherit;border-bottom:1px solid rgba(199,212,226,.28);text-decoration:none}
+body.paradigm-corporate .corp-footer a:hover,body.paradigm-corporate .corp-footer a:focus-visible{color:#e8f0f7;border-bottom-color:rgba(232,240,247,.7)}
+body.paradigm-corporate .corp-form .form-legal{margin:0 0 1.25rem;font-size:.82rem;line-height:1.5;color:rgba(199,212,226,.62)}
+body.paradigm-corporate .corp-form .form-legal a{color:inherit;border-bottom:1px solid rgba(199,212,226,.32);text-decoration:none}
+body.paradigm-corporate .legal-section .narrative-grid p{margin:0 0 1.1rem}
+body.paradigm-corporate .legal-section .narrative-grid strong{color:#e8f0f7;font-weight:550}
+body.paradigm-corporate .legal-section a{color:#9cc9f2;border-bottom:1px solid rgba(156,201,242,.35);text-decoration:none;overflow-wrap:anywhere}
