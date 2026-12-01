@@ -1343,3 +1343,11 @@ body.paradigm-corporate .corp-form .form-legal a{color:inherit;border-bottom:1px
 body.paradigm-corporate .legal-section .narrative-grid p{margin:0 0 1.1rem}
 body.paradigm-corporate .legal-section .narrative-grid strong{color:#e8f0f7;font-weight:550}
 body.paradigm-corporate .legal-section a{color:#9cc9f2;border-bottom:1px solid rgba(156,201,242,.35);text-decoration:none;overflow-wrap:anywhere}
+
+/* 2026-12 — « À propos » : le logo aux deux anneaux remplace le φ, en filigrane au centre du grand cercle
+   (cercle : 580 px, à 7 % du bord droit, centré verticalement dans l'en-tête). */
+body.paradigm-corporate .about-orbit{right:calc(7% + 290px);top:50%;transform:translate(50%,-50%);font-size:0;line-height:0}
+body.paradigm-corporate .orbit-rings{display:block;width:140px;height:84px}
+body.paradigm-corporate .orbit-rings i{width:84px;height:84px;border:1.5px solid rgba(230,238,246,.42)}
+body.paradigm-corporate .orbit-rings i+ i{left:56px;border-color:rgba(107,188,255,.5)}
+@media (max-width:1199px){body.paradigm-corporate .about-orbit{display:none}}
